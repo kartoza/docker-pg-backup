@@ -30,6 +30,7 @@ services:
       RUSTFS_ADDRESS: 0.0.0.0:9000
       RUSTFS_CONSOLE_ADDRESS: 0.0.0.0:9001
       RUSTFS_CONSOLE_ENABLE: "true"
+      RUSTFS_REGION: us-west-2
       RUSTFS_ACCESS_KEY: ${RUSTFS_ACCESS_KEY:-minio_admin}
       RUSTFS_SECRET_KEY: ${RUSTFS_SECRET_KEY:-secure_minio_secret}
       RUSTFS_CORS_ALLOWED_ORIGINS: '*'
